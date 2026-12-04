@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pega Conchas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container-jogo" id="app" data-tema="claro">
+    <!-- Cabeçalho com informações do jogo -->
+    <header class="cabecalho-pixel">
+      <div class="titulo-area">
+        <h1>PEGA CONCHAS</h1>
+        <span class="badge-pais" id="texto-pais">País de Gales — Castelo Costeiro</span>
+      </div>
+      <div class="controles-topo">
+        <span class="indicador" id="texto-fase">Fase 1/6</span>
+        <span class="indicador indicador-tempo" id="texto-tempo">03:00</span>
+        <button type="button" class="btn-pixel btn-pequeno" id="btn-tema" aria-label="Alternar tema claro ou escuro">
+          Tema
+        </button>
+      </div>
+    </header>
+
+    <!-- Painel do objetivo da fase atual -->
+    <section class="painel-alvo" aria-live="polite">
+      <div class="quadro-modelo" id="modelo-concha" aria-hidden="true"></div>
+      <div class="info-modelo">
+        <p class="label-alvo">PROCURE NA AREIA:</p>
+        <h2 id="nome-concha-alvo">Carregando...</h2>
+        <p class="dica-concha" id="dica-concha-alvo">Observe o formato e as linhas da concha.</p>
+        <p class="progresso-fase" id="progresso-conchas">Encontradas: 0 / 0</p>
+      </div>
+    </section>
+
+    <!-- Área da praia onde as conchas aparecem -->
+    <section class="cenariopraia" id="cenario-praia" data-pais="gales">
+      <div class="ceu-pixel">
+        <div class="sol-pixel"></div>
+        <div class="nuvem-pixel nuvem-1"></div>
+        <div class="nuvem-pixel nuvem-2"></div>
+        <!-- Monumento histórico em pixel art (muda conforme o país) -->
+        <div class="monumento-pixel" id="monumento-pais" aria-hidden="true"></div>
+      </div>
+      <div class="mar-pixel">
+        <div class="onda-pixel"></div>
+      </div>
+      <div class="areia-pixel" id="arena-conchas" role="region" aria-label="Areia da praia com conchas">
+        <!-- Os botões das conchas são criados pelo game.js -->
+      </div>
+
+      <!-- Tela inicial sobreposta -->
+      <div class="overlay-tela" id="tela-inicio">
+        <div class="caixa-dialogo">
+          <h2>EXPLORAÇÃO NAS PRAIAS HISTÓRICAS</h2>
+          <p>
+            Viaje pelo País de Gales, França e Grécia coletando as conchas marinhas certas!
+          </p>
+          <ul class="lista-regras">
+            <li>Clique em todas as conchas iguais ao modelo no topo.</li>
+            <li>Você tem <strong>3 minutos</strong> para completar as 6 fases.</li>
+            <li>Cada concha errada desconta <strong>15 segundos</strong>!</li>
+          </ul>
+          <button type="button" class="btn-pixel btn-primario" id="btn-iniciar">
+            COMEÇAR A COLETAR
+          </button>
+        </div>
+      </div>
+
+      <!-- Tela final (Vitória ou Tempo Esgotado) -->
+      <div class="overlay-tela oculto" id="tela-fim">
+        <div class="caixa-dialogo">
+          <h2 id="titulo-fim">FIM DA EXPEDIÇÃO!</h2>
+          <p id="mensagem-fim">Você completou a coleção!</p>
+          <div class="resumo-final">
+            <p><strong>Pontuação:</strong> <span id="pontuacao-final">0</span></p>
+            <p><strong>Tempo restante:</strong> <span id="tempo-final">00:00</span></p>
+          </div>
+          <button type="button" class="btn-pixel btn-primario" id="btn-reiniciar">
+            JOGAR NOVAMENTE
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Barra de feedback educativo -->
+    <footer class="barra-feedback" id="barra-feedback" role="status" aria-live="polite">
+      Clique em "Começar a Coletar" para iniciar sua jornada científica!
+    </footer>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

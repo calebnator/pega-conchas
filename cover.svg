@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  
+  <rect x="0" y="0" width="800" height="190" fill="#7cc6fe" />
+  
+  <rect x="64" y="36" width="52" height="52" fill="#ffd166" />
+  <rect x="60" y="40" width="60" height="44" fill="#ffd166" />
+  
+  <rect x="190" y="48" width="96" height="24" fill="#ffffff" />
+  <rect x="206" y="36" width="64" height="12" fill="#ffffff" />
+  <rect x="520" y="64" width="112" height="24" fill="#ffffff" />
+  <rect x="540" y="52" width="72" height="12" fill="#ffffff" />
+  
+  <rect x="620" y="110" width="32" height="80" fill="#8d99ae" />
+  <rect x="668" y="90" width="36" height="100" fill="#8d99ae" />
+  <rect x="720" y="110" width="32" height="80" fill="#8d99ae" />
+  <rect x="644" y="130" width="84" height="60" fill="#6c757d" />
+  
+  <rect x="0" y="190" width="800" height="65" fill="#2a9d8f" />
+  <rect x="40" y="238" width="60" height="8" fill="#ffffff" />
+  <rect x="180" y="238" width="60" height="8" fill="#ffffff" />
+  <rect x="340" y="238" width="60" height="8" fill="#ffffff" />
+  <rect x="500" y="238" width="60" height="8" fill="#ffffff" />
+  <rect x="660" y="238" width="60" height="8" fill="#ffffff" />
+  
+  <rect x="0" y="255" width="800" height="195" fill="#f4d58d" />
+  <rect x="90" y="310" width="12" height="12" fill="#e2be6b" />
+  <rect x="260" y="390" width="12" height="12" fill="#e2be6b" />
+  <rect x="540" y="300" width="12" height="12" fill="#e2be6b" />
+  <rect x="700" y="370" width="12" height="12" fill="#e2be6b" />
+
+  
+  <g transform="translate(110, 300) scale(6)">
+    <rect x="5" y="2" width="6" height="2" fill="#f4a261" />
+    <rect x="3" y="4" width="10" height="2" fill="#e76f51" />
+    <rect x="2" y="6" width="12" height="4" fill="#f4a261" />
+    <rect x="4" y="10" width="8" height="2" fill="#e76f51" />
+    <rect x="4" y="12" width="8" height="2" fill="#d62828" />
+    <rect x="7" y="4" width="2" height="8" fill="#ffe8d6" />
+  </g>
+
+  
+  <g transform="translate(352, 308) scale(6)">
+    <rect x="5" y="3" width="6" height="2" fill="#9b5de5" />
+    <rect x="3" y="5" width="10" height="6" fill="#f15bb5" />
+    <rect x="5" y="11" width="6" height="2" fill="#9b5de5" />
+    <rect x="6" y="6" width="4" height="4" fill="#fee440" />
+    <rect x="7" y="7" width="2" height="2" fill="#2b2118" />
+  </g>
+
+  
+  <g transform="translate(590, 300) scale(6)">
+    <rect x="7" y="1" width="2" height="2" fill="#e9c46a" />
+    <rect x="6" y="3" width="4" height="3" fill="#f4a261" />
+    <rect x="5" y="6" width="6" height="3" fill="#e9c46a" />
+    <rect x="4" y="9" width="8" height="3" fill="#f4a261" />
+    <rect x="3" y="12" width="10" height="2" fill="#e76f51" />
+  </g>
+
+  
+  <rect x="170" y="76" width="460" height="86" fill="#fff8e7" stroke="#2b2118" stroke-width="8" />
+  <text x="400" y="126" font-family="Courier New, Courier, monospace" font-size="42" font-weight="bold" fill="#2b2118" text-anchor="middle">PEGA CONCHAS</text>
+  <text x="400" y="150" font-family="Courier New, Courier, monospace" font-size="16" font-weight="bold" fill="#e06d1b" text-anchor="middle">CIÊNCIAS • PRAIAS HISTÓRICAS</text>
+</svg>

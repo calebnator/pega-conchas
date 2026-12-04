@@ -1,0 +1,16 @@
+{
+  "slug": "pega-conchas",
+  "title": "Pega Conchas",
+  "author": "Calebe",
+  "authorClass": "8º A - Vicente Rijo",
+  "discipline": "Ciência da Computação",
+  "grades": ["6º ano", "7º ano", "8º ano", "9º ano"],
+  "tags": ["ciências", "moluscos", "conchas", "pixel-art", "praia"],
+  "description": "Jogo educativo em pixel art onde o jogador viaja por praias históricas do País de Gales, França e Grécia para identificar e coletar diferentes tipos de conchas marinhas pelas suas características.",
+  "instructions": "Observe o modelo da concha no topo da tela e clique em todas as conchas iguais na areia antes que os 3 minutos acabem. Cada erro desconta 15 segundos.",
+  "duration": "3 min",
+  "version": "1.0.0",
+  "entry": "index.html",
+  "cover": "cover.svg",
+  "createdAt": "2026-12-04"
+}
